@@ -62,6 +62,7 @@ Os testes cobrem ordenação crescente e decrescente, estabilidade, chaves `str`
 ```bash
 python3 sort_csv.py ENTRADA.csv --key COLUNA [opções]
 ```
+Nota: como eu uso Linux, os comandos aqui usam python3. No Windows, substitua por py ou python.
 
 | Opção | Significado | Padrão |
 |---|---|---|
