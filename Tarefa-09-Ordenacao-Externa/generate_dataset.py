@@ -34,12 +34,14 @@ LCG_MODULUS = 2**32
 LCG_MULTIPLIER = 1664525
 MAX_RECORDS = LCG_MODULUS
 
-FIRST_NAMES = ["Ana", "Bruno", "Carla", "Diego", "Elisa", "Felipe", "Gabriela", "Hugo",
-               "Isabela", "João", "Karen", "Lucas", "Marina", "Nuno", "Olívia", "Pedro"]
-LAST_NAMES = ["Silva", "Santos", "Oliveira", "Souza", "Pereira", "Costa", "Rodrigues",
-              "Almeida", "Nascimento", "Lima", "Araújo", "Ribeiro", "Carvalho", "Gomes"]
+FIRST_NAMES = ["John", "Rose", "Dave", "Jade", "Jane", "Roxy", "Dirk", "Jake",
+               "Karkat", "Terezi", "Vriska", "Tavros", "Kanaya", "Gamzee", "Eridan", "Feferi"]
+
+LAST_NAMES = ["Egbert", "Lalonde", "Strider", "Harley", "Crocker", "English",
+              "Vantas", "Pyrope", "Serket", "Captor", "Maryam", "Makara",
+              "Ampora", "Peixes"]
 COURSES = ["Matemática Aplicada", "Ciência da Computação", "Estatística",
-           "Engenharia", "Física"]
+           "Engenharia Matemática", "Física"]
 
 
 def generate_dataset(output_path: str | Path, records: int, seed: int) -> None:
