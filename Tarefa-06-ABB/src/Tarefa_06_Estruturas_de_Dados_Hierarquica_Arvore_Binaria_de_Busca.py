@@ -1,14 +1,25 @@
-from typing import Optional
+from collections import deque
+from typing import Iterable, Optional, Tuple
 import os
+
 
 # 1. CLASSE REGISTRO
 
 class Registro:
 
-    def __init__(self, cpf, nome, nascimento):
+    def __init__(self, cpf, nome, nascimento, chave_ordenacao="cpf"):
         self.cpf = cpf
         self.nome = nome
         self.nascimento = nascimento
+        self.chave_ordenacao = chave_ordenacao
+
+    def _valor_chave(self):
+        return getattr(self, self.chave_ordenacao, self.cpf)
+
+    def __lt__(self, outro):
+        if not isinstance(outro, Registro):
+            return NotImplemented
+        return self._valor_chave() < outro._valor_chave()
 
     def __str__(self):
         return (
@@ -16,6 +27,7 @@ class Registro:
             f"Nome: {self.nome} | "
             f"Nascimento: {self.nascimento}"
         )
+
 
 # 2. CLASSE NO DO INDICE
 
@@ -30,15 +42,23 @@ class NoIndice:
         self.esquerda = None
         self.direita = None
 
+
 # 3. CLASSE ABB DE INDICE
 
 class ABBIndice:
 
-    def __init__(self):
+    def __init__(self, itens: Optional[Iterable[Tuple]] = None):
         self.raiz = None
 
-    # INSERCAO
+        if itens is not None:
+            for item in itens:
+                if isinstance(item, tuple) and len(item) == 2:
+                    chave, linha = item
+                else:
+                    chave, linha = item, 0
+                self.inserir(chave, linha)
 
+    # INSERCAO
 
     def inserir(self, chave, linha):
 
@@ -68,7 +88,8 @@ class ABBIndice:
 
             else:
                 # Chave repetida: adiciona outra linha
-                atual.linhas.append(linha)
+                if linha not in atual.linhas:
+                    atual.linhas.append(linha)
                 return
 
     # BUSCA
@@ -89,6 +110,16 @@ class ABBIndice:
                 atual = atual.direita
 
         return None
+
+    # REMOVER POR CHAVE
+
+    def remover(self, chave):
+        antes = self.buscar(chave)
+        if antes is None:
+            return False
+
+        self.raiz = self._remover_no(self.raiz, chave)
+        return True
 
     # REMOVER UMA REFERENCIA
 
@@ -139,18 +170,7 @@ class ABBIndice:
             if no.direita is None:
                 return no.esquerda, True
 
-            # Dois filhos: utiliza o sucessor
-            sucessor = self._menor(no.direita)
-
-            no.chave = sucessor.chave
-            no.linhas = sucessor.linhas.copy()
-
-            # Remove o sucessor original
-            no.direita = self._remover_no(
-                no.direita, sucessor.chave
-            )
-
-            return no, True
+            return self._substituir_por_sucessor(no), True
 
     # REMOVER NO COMPLETO
 
@@ -177,15 +197,17 @@ class ABBIndice:
             if no.direita is None:
                 return no.esquerda
 
-            sucessor = self._menor(no.direita)
+            no = self._substituir_por_sucessor(no)
 
-            no.chave = sucessor.chave
-            no.linhas = sucessor.linhas.copy()
+        return no
 
-            no.direita = self._remover_no(
-                no.direita, sucessor.chave
-            )
-
+    def _substituir_por_sucessor(self, no):
+        sucessor = self._menor(no.direita)
+        no.chave = sucessor.chave
+        no.linhas = sucessor.linhas.copy()
+        no.direita = self._remover_no(
+            no.direita, sucessor.chave
+        )
         return no
 
     # ENCONTRAR MENOR NO
@@ -197,27 +219,71 @@ class ABBIndice:
 
         return no
 
-    # PERCURSO EM ORDEM
+    # PERCURSOS
 
-    def em_ordem(self):
-
+    def pre_ordem(self):
         resultado = []
 
         def percorrer(no):
-
             if no is not None:
-
+                resultado.append((no.chave, no.linhas.copy()))
                 percorrer(no.esquerda)
-
-                resultado.append(
-                    (no.chave, no.linhas.copy())
-                )
-
                 percorrer(no.direita)
 
         percorrer(self.raiz)
+        return resultado
+
+    def em_ordem(self):
+        resultado = []
+
+        def percorrer(no):
+            if no is not None:
+                percorrer(no.esquerda)
+                resultado.append((no.chave, no.linhas.copy()))
+                percorrer(no.direita)
+
+        percorrer(self.raiz)
+        return resultado
+
+    def pos_ordem(self):
+        resultado = []
+
+        def percorrer(no):
+            if no is not None:
+                percorrer(no.esquerda)
+                percorrer(no.direita)
+                resultado.append((no.chave, no.linhas.copy()))
+
+        percorrer(self.raiz)
+        return resultado
+
+    def em_largura(self):
+        if self.raiz is None:
+            return []
+
+        resultado = []
+        fila = deque([self.raiz])
+
+        while fila:
+            no = fila.popleft()
+            resultado.append((no.chave, no.linhas.copy()))
+
+            if no.esquerda is not None:
+                fila.append(no.esquerda)
+            if no.direita is not None:
+                fila.append(no.direita)
 
         return resultado
+
+    def em_profundidade(self, ordem="pre"):
+        if ordem == "pre":
+            return self.pre_ordem()
+        elif ordem == "em":
+            return self.em_ordem()
+        elif ordem == "pos":
+            return self.pos_ordem()
+        else:
+            raise ValueError("Ordem invalida. Use 'pre', 'em' ou 'pos'.")
 
     # LIMPAR ARVORE
 
@@ -235,6 +301,7 @@ class ABBIndice:
 
         liberar(self.raiz)
         self.raiz = None
+
 
 # 4. CLASSE ARQUIVO INDEXADO
 
