@@ -1,0 +1,121 @@
+ID_Registro,DRE,Nome,Curso,Periodo_Ingresso,CR,Status
+REG-0044,123946335,Felipe Costa,Engenharia de Producao,2023.2,6.43,Ativo
+REG-0101,125308496,Bruno Fernandes,Ciencia da Computacao,2022.2,7.30,Trancado
+REG-0065,125375504,Vinicius Soares,Engenharia de Producao,2026.1,9.33,Trancado
+REG-0059,125112038,Arthur Gomes,Ciencia da Computacao,2023.2,5.88,Ativo
+REG-0037,123356787,Carla Carvalho,Estatistica,2022.1,5.22,Ativo
+REG-0020,122358607,Felipe Carvalho,Engenharia de Producao,2026.1,6.18,Trancado
+REG-0041,123733052,Joao Ribeiro,Matematica Aplicada,2024.2,6.17,Ativo
+REG-0026,122802729,Arthur Pereira,Engenharia de Producao,2022.2,9.53,Ativo
+REG-0085,126876646,Tatiana Martins,Engenharia de Producao,2023.2,5.55,Ativo
+REG-0022,122629903,Isabela Almeida,Estatistica,2025.1,8.40,Trancado
+REG-0087,123520651,Samuel Silva,Matematica Aplicada,2022.2,9.55,Ativo
+REG-0093,125864544,Elena Rodrigues,Ciencia da Computacao,2025.1,8.39,Ativo
+REG-0006,121476417,Helena Vieira,Matematica Aplicada,2022.2,8.57,Ativo
+REG-0091,121476417,Helena Vieira,Matematica Aplicada,2022.2,8.57,Ativo
+REG-0084,126855731,Daniela Ferreira,Estatistica,2022.2,7.86,Ativo
+REG-0033,123183667,Vinicius Soares,Matematica Aplicada,2024.1,9.49,Ativo
+REG-0051,124479580,Isabela Santos,Matematica,2025.1,5.21,Ativo
+REG-0082,126779514,Henrique Rodrigues,Engenharia de Producao,2022.2,7.79,Ativo
+REG-0103,124711878,Joao Gomes,Ciencia da Computacao,2025.1,8.81,Ativo
+REG-0016,122205907,Arthur Souza,Matematica Aplicada,2025.1,8.55,Ativo
+REG-0054,124514850,Mariana Gomes,Fisica,2023.1,6.08,Trancado
+REG-0074,126429963,Nicolas Lopes,Matematica Aplicada,2025.1,6.75,Trancado
+REG-0050,124456778,Lucas Costa,Engenharia de Producao,2022.2,6.97,Ativo
+REG-0010,121738720,Diego Pereira,Ciencia da Computacao,2022.2,6.76,Ativo
+REG-0062,125191161,Helena Souza,Engenharia de Producao,2023.2,6.01,Trancado
+REG-0027,122817870,Tatiana Barbosa,Matematica Aplicada,2022.2,7.13,Ativo
+REG-0089,122205907,Arthur Souza,Matematica Aplicada,2025.1,8.55,Ativo
+REG-0009,121678856,Beatriz Gomes,Engenharia de Producao,2024.2,7.22,Trancado
+REG-0005,121340174,Ana Souza,Estatistica,2024.1,6.30,Ativo
+REG-0095,124331148,Lucas Soares,Engenharia de Producao,2024.2,9.52,Ativo
+REG-0023,122694731,Elena Alves,Estatistica,2023.2,9.66,Ativo
+REG-0001,121131244,Diego Fernandes,Estatistica,2024.2,5.71,Trancado
+REG-0109,125590785,Yasmin Pereira,Estatistica,2026.1,5.56,Ativo
+REG-0012,121877572,Henrique Oliveira,Matematica Aplicada,2024.2,5.53,Ativo
+REG-0054,124514850,Mariana Gomes,Fisica,2023.1,6.08,Trancado
+REG-0078,126684004,Gabriela Almeida,Estatistica,2024.2,8.70,Trancado
+REG-0071,126216739,Bruno Alves,Engenharia de Producao,2025.1,9.36,Ativo
+REG-0056,124711878,Joao Gomes,Ciencia da Computacao,2025.1,8.81,Ativo
+REG-0007,121496922,Daniela Fernandes,Ciencia da Computacao,2023.1,8.23,Ativo
+REG-0019,122271339,Bruno Fernandes,Matematica Aplicada,2022.2,9.46,Ativo
+REG-0039,123520651,Samuel Silva,Matematica Aplicada,2022.2,9.55,Ativo
+REG-0009,121678856,Beatriz Gomes,Engenharia de Producao,2024.2,7.22,Trancado
+REG-0075,126542666,Caio Ferreira,Engenharia de Producao,2023.1,9.71,Ativo
+REG-0069,125864544,Elena Rodrigues,Ciencia da Computacao,2025.1,8.39,Ativo
+REG-0081,126748564,Daniela Silva,Ciencia da Computacao,2023.2,9.06,Ativo
+REG-0014,121895667,Henrique Lopes,Engenharia de Producao,2023.2,5.63,Trancado
+REG-0066,125542417,Olivia Lima,Ciencia da Computacao,2024.1,8.72,Trancado
+REG-0062,125191161,Helena Souza,Engenharia de Producao,2023.2,6.01,Trancado
+REG-0115,123263032,Isabela Gomes,Fisica,2023.2,8.50,Ativo
+REG-0105,125112038,Arthur Gomes,Ciencia da Computacao,2023.2,5.88,Ativo
+REG-0119,122832052,Igor Lima,Ciencia da Computacao,2024.2,6.30,Trancado
+REG-0070,126207473,Carla Carvalho,Engenharia de Producao,2024.2,7.70,Trancado
+REG-0057,124717889,Olivia Almeida,Engenharia de Producao,2023.2,7.55,Ativo
+REG-0021,122377746,Helena Santos,Ciencia da Computacao,2025.1,5.21,Trancado
+REG-0013,121892495,Isabela Lopes,Ciencia da Computacao,2023.1,8.53,Trancado
+REG-0047,123983794,Mariana Costa,Estatistica,2022.2,9.65,Ativo
+REG-0008,121498382,Isabela Soares,Fisica,2025.1,9.64,Ativo
+REG-0015,121944151,Lucas Carvalho,Engenharia de Producao,2026.1,9.17,Ativo
+REG-0017,122245051,Henrique Alves,Ciencia da Computacao,2026.1,5.84,Ativo
+REG-0020,122358607,Felipe Carvalho,Engenharia de Producao,2026.1,6.18,Trancado
+REG-0018,122246316,Isabela Almeida,Ciencia da Computacao,2022.2,7.24,Ativo
+REG-0030,122900581,Ana Almeida,Fisica,2022.2,5.54,Ativo
+REG-0077,126671412,Elena Almeida,Ciencia da Computacao,2022.1,6.40,Ativo
+REG-0117,122930555,Rafaela Lima,Ciencia da Computacao,2024.2,9.25,Ativo
+REG-0043,123835911,Igor Pereira,Ciencia da Computacao,2023.1,9.25,Ativo
+REG-0055,124662275,Arthur Ferreira,Fisica,2024.1,7.07,Ativo
+REG-0045,123948749,Mariana Santos,Engenharia de Producao,2023.2,6.12,Trancado
+REG-0068,125617488,Henrique Lima,Estatistica,2024.2,9.31,Ativo
+REG-0080,126712982,Lucas Pereira,Matematica,2022.2,8.79,Ativo
+REG-0048,124331148,Lucas Soares,Engenharia de Producao,2024.2,9.52,Ativo
+REG-0040,123705397,Samuel Santos,Estatistica,2023.1,7.18,Ativo
+REG-0111,123771088,Arthur Souza,Estatistica,2025.1,9.68,Ativo
+REG-0052,124497887,Lucas Carvalho,Matematica Aplicada,2024.2,8.07,Ativo
+REG-0029,122838797,Elena Gomes,Engenharia de Producao,2024.2,9.47,Ativo
+REG-0038,123472528,Yasmin Lima,Ciencia da Computacao,2026.1,7.74,Trancado
+REG-0052,124497887,Lucas Carvalho,Matematica Aplicada,2024.2,8.07,Ativo
+REG-0003,121214975,Rafaela Souza,Matematica,2024.1,9.07,Ativo
+REG-0018,122246316,Isabela Almeida,Ciencia da Computacao,2022.2,7.24,Ativo
+REG-0083,126781453,Olivia Lima,Estatistica,2023.1,7.99,Ativo
+REG-0061,125166613,Beatriz Martins,Engenharia de Producao,2025.1,6.32,Ativo
+REG-0085,126876646,Tatiana Martins,Engenharia de Producao,2023.2,5.55,Ativo
+REG-0045,123948749,Mariana Santos,Engenharia de Producao,2023.2,6.12,Trancado
+REG-0099,121148050,Felipe Almeida,Matematica Aplicada,2024.1,9.67,Ativo
+REG-0053,124500156,Caio Gomes,Fisica,2024.1,8.27,Ativo
+REG-0031,122930555,Rafaela Lima,Ciencia da Computacao,2024.2,9.25,Ativo
+REG-0011,121865179,Tatiana Pereira,Matematica Aplicada,2022.2,8.46,Ativo
+REG-0025,122787277,Bruno Soares,Matematica Aplicada,2023.1,5.52,Ativo
+REG-0067,125590785,Yasmin Pereira,Estatistica,2026.1,5.56,Ativo
+REG-0002,121148050,Felipe Almeida,Matematica Aplicada,2024.1,9.67,Ativo
+REG-0072,126279451,Gustavo Vieira,Engenharia de Producao,2026.1,5.23,Ativo
+REG-0055,124662275,Arthur Ferreira,Fisica,2024.1,7.07,Ativo
+REG-0073,126338968,Joao Martins,Engenharia de Producao,2023.2,7.45,Ativo
+REG-0077,126671412,Elena Almeida,Ciencia da Computacao,2022.1,6.40,Ativo
+REG-0113,123705397,Samuel Santos,Estatistica,2023.1,7.18,Ativo
+REG-0047,123983794,Mariana Costa,Estatistica,2022.2,9.65,Ativo
+REG-0034,123207175,Helena Rodrigues,Estatistica,2022.2,9.29,Ativo
+REG-0046,123969693,Lucas Gomes,Ciencia da Computacao,2023.2,5.31,Ativo
+REG-0028,122832052,Igor Lima,Ciencia da Computacao,2024.2,6.30,Trancado
+REG-0063,125308496,Bruno Fernandes,Ciencia da Computacao,2022.2,7.30,Trancado
+REG-0024,122757924,Caio Costa,Matematica Aplicada,2022.1,7.89,Ativo
+REG-0030,122900581,Ana Almeida,Fisica,2022.2,5.54,Ativo
+REG-0064,125363626,Arthur Soares,Fisica,2024.2,9.57,Trancado
+REG-0004,121329258,Elena Ribeiro,Ciencia da Computacao,2022.1,7.96,Trancado
+REG-0044,123946335,Felipe Costa,Engenharia de Producao,2023.2,6.43,Ativo
+REG-0049,124391476,Helena Lima,Ciencia da Computacao,2024.1,5.38,Trancado
+REG-0014,121895667,Henrique Lopes,Engenharia de Producao,2023.2,5.63,Trancado
+REG-0079,126688637,Isabela Carvalho,Estatistica,2022.2,7.36,Ativo
+REG-0073,126338968,Joao Martins,Engenharia de Producao,2023.2,7.45,Ativo
+REG-0060,125127824,Henrique Lopes,Fisica,2022.2,7.29,Ativo
+REG-0097,125375504,Vinicius Soares,Engenharia de Producao,2026.1,9.33,Trancado
+REG-0050,124456778,Lucas Costa,Engenharia de Producao,2022.2,6.97,Ativo
+REG-0058,124766563,Arthur Oliveira,Estatistica,2024.2,5.63,Ativo
+REG-0036,123270555,Arthur Lima,Fisica,2026.1,6.36,Ativo
+REG-0012,121877572,Henrique Oliveira,Matematica Aplicada,2024.2,5.53,Ativo
+REG-0107,125617488,Henrique Lima,Estatistica,2024.2,9.31,Ativo
+REG-0032,123169403,Lucas Gomes,Ciencia da Computacao,2026.1,9.04,Ativo
+REG-0034,123207175,Helena Rodrigues,Estatistica,2022.2,9.29,Ativo
+REG-0042,123771088,Arthur Souza,Estatistica,2025.1,9.68,Ativo
+REG-0035,123263032,Isabela Gomes,Fisica,2023.2,8.50,Ativo
+REG-0076,126581141,Igor Martins,Fisica,2022.1,5.59,Trancado
