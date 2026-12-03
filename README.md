@@ -9,10 +9,10 @@ A organização é feita por tarefa: cada diretório reúne o enunciado resumido
 | Tarefa | Tema | Situação neste repositório |
 |---|---|---|
 | [05 — Estruturas Lineares](Tarefa-05-Estruturas-Lineares/) | Listas encadeadas, filas e deque | Estrutura inicial e guia de requisitos criados |
-| [06 — Árvore Binária de Busca](Tarefa-06-ABB/) | ABB e índice de registros | Diretório inicial |
-| [08 — Tabela Hash](Tarefa-08-Hash/) | Dispersão, colisões e deduplicação | Diretório inicial |
-| [09 — Ordenação Externa](Tarefa-09-Ordenacao-Externa/) | MergeSort externo para CSV | Implementação, testes e documentação |
-| [10 — Grafos](Tarefa-10-Grafos/) | Grafos, dígrafos, multigrafos e hipergrafos | Diretório inicial |
+| [06 — Árvore Binária de Busca](Tarefa-06-ABB/) | ABB e índice de registros | Finalizado |
+| [08 — Tabela Hash](Tarefa-08-Hash/) | Dispersão, colisões e deduplicação | Finalizado |
+| [09 — Ordenação Externa](Tarefa-09-Ordenacao-Externa/) | MergeSort externo para CSV | Finalizado |
+| [10 — Grafos](Tarefa-10-Grafos/) | Grafos, dígrafos, multigrafos e hipergrafos | Finalizado |
 
 Os status acima descrevem apenas o que está versionado aqui.
 
